@@ -34,3 +34,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+
+# static folder for DigitalOcean App Platform
+_static
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
